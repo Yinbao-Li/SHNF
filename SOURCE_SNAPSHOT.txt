@@ -1,0 +1,5 @@
+Detached working copy for Spatial HNF (SHNF).
+Core HNF API kept; STEAD removed from this tree only.
+Prototype: Morphogen + Geometric Huygens + ShapeNet55 morph-memory completion.
+Train: python train_shnf.py --device cpu --max-train 256
+Metrics: ablation_gap, attractor_cd/state_cosine, category probe_acc.
